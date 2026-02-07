@@ -29,3 +29,4 @@ After the score reaches 15, the obstacle sometimes disappears and reappears midw
 ✨ Creator’s Note
 "This is a simple, beginner-friendly project made for practice and learning. I know the code could be optimized and made more complex, but for now, it reflects steady progress and consistency. Any feedback is appreciated!"
 
+"Contribution by [Ananya Kaushik]"
